@@ -1,30 +1,29 @@
 ## Hi, I'm Jax 👋
 
-I'm interested in software engineering, backend systems, and building reliable software.
+I'm interested in software engineering, backend systems, and algorithms.
 
 Currently focused on improving fundamentals, especially in:
 - backend development
 - system design
+- algorithms and machine learning
 - writing clean, maintainable code
 
-This profile is a place to document my learning and experiments.
+This profile is a place to document my learning, experiments, and selected work.
 
-📍 Shenzhen / Beijing, China
+📍 Shenzhen / Beijing, China  
+📫 Contact: [jax.liii61@gmail.com](jax.liii61@gmail.com)
 
+---
 
-![stats](https://github-readme-stats.vercel.app/api?username=Xiaoni-61)
+Selected work:
 
-<!--
-**Xiaoni-61/Xiaoni-61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Algorithms / Machine Learning
+- [RL-Practice](https://github.com/Xiaoni-61/RL-Practice) — reinforcement learning algorithms and practice
+- [Learn2Move](https://github.com/Xiaoni-61/Learn2Move) — visualized reinforcement learning playground
 
-Here are some ideas to get you started:
+Applications
+- [civil-engineering-dream](https://github.com/Xiaoni-61/civil-engineering-dream) — a web-based simulation game
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Xiaoni-61&hide_title=true&show_icons=true)
